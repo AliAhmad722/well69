@@ -7,7 +7,7 @@ export default function StructuredProgrammingPage() {
   // Yeh code type hoga (sirf dikhane ke liye)
   const codeSnippet = `
 function showProfile() {
-  console.log("Name: Ali Ahmad");
+  console.log("Name: Ali -Ahmad");
   console.log("Country: Pakistan");
   console.log("Message: Hello World!");
   console.log("Image: profile");
